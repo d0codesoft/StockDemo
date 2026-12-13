@@ -1,0 +1,56 @@
+{
+  "object": {
+    "$object": "entity",
+    "id": {
+      "value": "7e8241b1-0c93-565a-9847-d163510210ec"
+    },
+    "name": "ЕдиницыИзмерения",
+    "synonym": {
+      "defaultValue": "ЕдиницыИзмерения",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "8d7b8de6-8282-5a11-b1a7-54cfc5b233c1"
+        },
+        "name": "Код",
+        "synonym": {
+          "defaultValue": "Код",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "2d4760b5-2ce8-5bd7-acde-57f3da286197"
+        },
+        "name": "Наименование",
+        "synonym": {
+          "defaultValue": "Наименование",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      }
+    ],
+    "hierarchical": false,
+    "hierarchyMode": 0,
+    "ownerIds": [],
+    "codeLength": null,
+    "descriptionLength": null
+  }
+}

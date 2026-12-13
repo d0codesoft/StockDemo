@@ -1,0 +1,97 @@
+{
+  "object": {
+    "$object": "register",
+    "id": {
+      "value": "9991e08a-2007-5190-8343-dde6d956a6db"
+    },
+    "name": "КонтрольныеОстатки",
+    "synonym": {
+      "defaultValue": "КонтрольныеОстатки",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "ef9e0070-120f-535f-8722-84782acba762"
+        },
+        "name": "Организация",
+        "synonym": {
+          "defaultValue": "Организация",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Dimension"
+      },
+      {
+        "id": {
+          "value": "852603f1-de6e-574e-9f8c-532492b5655c"
+        },
+        "name": "Склад",
+        "synonym": {
+          "defaultValue": "Склад",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Dimension"
+      },
+      {
+        "id": {
+          "value": "b66a7f2c-0246-5e54-8f9f-7e8cc3bd99e1"
+        },
+        "name": "Номенклатура",
+        "synonym": {
+          "defaultValue": "Номенклатура",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "346db12c-492c-5e89-b247-feafc027e456"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Dimension"
+      },
+      {
+        "id": {
+          "value": "eba582f6-3599-5dfe-9b35-c4c9a9f65649"
+        },
+        "name": "Количество",
+        "synonym": {
+          "defaultValue": "Количество",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "Decimal",
+          "constraints": {
+            "$constraint": "decimal",
+            "precision": 18,
+            "scale": 3,
+            "signMode": "Any"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Resource"
+      }
+    ],
+    "periodicity": 2,
+    "writeMode": 0
+  }
+}

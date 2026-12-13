@@ -1,0 +1,682 @@
+{
+  "roles": [
+    {
+      "id": {
+        "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+      },
+      "name": "Кладовщик",
+      "description": null,
+      "permissions": [
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "7e8241b1-0c93-565a-9847-d163510210ec"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "7e8241b1-0c93-565a-9847-d163510210ec"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "7e8241b1-0c93-565a-9847-d163510210ec"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "346db12c-492c-5e89-b247-feafc027e456"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "346db12c-492c-5e89-b247-feafc027e456"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "346db12c-492c-5e89-b247-feafc027e456"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "9991e08a-2007-5190-8343-dde6d956a6db"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "9991e08a-2007-5190-8343-dde6d956a6db"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "9991e08a-2007-5190-8343-dde6d956a6db"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "823c44ff-be28-55ed-8193-4c2cc3358c96"
+          },
+          "operation": 13,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68a8e53-fcaf-56b5-af4c-6bb99d2836e0"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68a8e53-fcaf-56b5-af4c-6bb99d2836e0"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68a8e53-fcaf-56b5-af4c-6bb99d2836e0"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68a8e53-fcaf-56b5-af4c-6bb99d2836e0"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68a8e53-fcaf-56b5-af4c-6bb99d2836e0"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68a8e53-fcaf-56b5-af4c-6bb99d2836e0"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "98f3973a-1027-5d7e-869d-cc09f162bc9d"
+          },
+          "operation": 13,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68adfcd-556c-5cb3-b0d6-a685a9b0abbd"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68adfcd-556c-5cb3-b0d6-a685a9b0abbd"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68adfcd-556c-5cb3-b0d6-a685a9b0abbd"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68adfcd-556c-5cb3-b0d6-a685a9b0abbd"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68adfcd-556c-5cb3-b0d6-a685a9b0abbd"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "c68adfcd-556c-5cb3-b0d6-a685a9b0abbd"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+          },
+          "operation": 13,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+          },
+          "operation": 0,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+          },
+          "operation": 1,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+          },
+          "operation": 2,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+          },
+          "operation": 3,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+          },
+          "operation": 6,
+          "effect": 0,
+          "sourceRight": null
+        },
+        {
+          "roleId": {
+            "value": "cc2a5ed9-b5b8-5e29-bda6-08ef89dbeca8"
+          },
+          "targetObjectId": {
+            "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+          },
+          "operation": 7,
+          "effect": 0,
+          "sourceRight": null
+        }
+      ],
+      "fieldPermissions": [],
+      "rowAccessRules": [],
+      "source": {
+        "sourceSystem": "SCODEVIA",
+        "sourcePath": "",
+        "sourceVersion": null
+      }
+    }
+  ],
+  "roleCombination": 0,
+  "diagnostics": []
+}

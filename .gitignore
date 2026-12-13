@@ -1,0 +1,15 @@
+*.ownerpconfig
+*.scodevia
+*.1CD
+*.dt
+.env
+.env.*
+*.log
+*.pfx
+*.key
+.scodelocal/
+.vs/
+bin/
+obj/
+change.json
+reviewed.json

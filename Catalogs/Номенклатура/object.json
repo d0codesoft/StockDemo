@@ -1,0 +1,75 @@
+{
+  "object": {
+    "$object": "entity",
+    "id": {
+      "value": "346db12c-492c-5e89-b247-feafc027e456"
+    },
+    "name": "Номенклатура",
+    "synonym": {
+      "defaultValue": "Номенклатура",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "9d31ae60-d970-56de-85fc-6e69985b4d02"
+        },
+        "name": "Код",
+        "synonym": {
+          "defaultValue": "Код",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "904a0dc6-01fc-5bea-8ff5-89c0cc01b2da"
+        },
+        "name": "Наименование",
+        "synonym": {
+          "defaultValue": "Наименование",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "4386363f-125b-522e-bdc1-5a6ee394402b"
+        },
+        "name": "ЕдиницаИзмерения",
+        "synonym": {
+          "defaultValue": "ЕдиницаИзмерения",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "7e8241b1-0c93-565a-9847-d163510210ec"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      }
+    ],
+    "hierarchical": false,
+    "hierarchyMode": 0,
+    "ownerIds": [],
+    "codeLength": null,
+    "descriptionLength": null
+  }
+}

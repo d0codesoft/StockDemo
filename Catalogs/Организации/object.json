@@ -1,0 +1,56 @@
+{
+  "object": {
+    "$object": "entity",
+    "id": {
+      "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+    },
+    "name": "Организации",
+    "synonym": {
+      "defaultValue": "Организации",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "0de556df-fd5d-54b9-bcc3-220f65f35c0b"
+        },
+        "name": "Код",
+        "synonym": {
+          "defaultValue": "Код",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "335946ca-5f2a-5803-b491-7de3088b6772"
+        },
+        "name": "Наименование",
+        "synonym": {
+          "defaultValue": "Наименование",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      }
+    ],
+    "hierarchical": false,
+    "hierarchyMode": 0,
+    "ownerIds": [],
+    "codeLength": null,
+    "descriptionLength": null
+  }
+}

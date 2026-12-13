@@ -1,0 +1,101 @@
+{
+  "object": {
+    "$object": "ledger",
+    "id": {
+      "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+    },
+    "name": "ОстаткиТоваров",
+    "synonym": {
+      "defaultValue": "ОстаткиТоваров",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "84b31e85-2f92-5664-97a3-2b023036376c"
+        },
+        "name": "Организация",
+        "synonym": {
+          "defaultValue": "Организация",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Dimension"
+      },
+      {
+        "id": {
+          "value": "4be98fcb-1fb0-5fc6-88f6-e23a4f62cd3b"
+        },
+        "name": "Склад",
+        "synonym": {
+          "defaultValue": "Склад",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Dimension"
+      },
+      {
+        "id": {
+          "value": "2e5ceb04-75ee-54ad-98da-397c466e92a5"
+        },
+        "name": "Номенклатура",
+        "synonym": {
+          "defaultValue": "Номенклатура",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "346db12c-492c-5e89-b247-feafc027e456"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Dimension"
+      },
+      {
+        "id": {
+          "value": "c71bcc84-c431-5031-97aa-af109a6da9fd"
+        },
+        "name": "Количество",
+        "synonym": {
+          "defaultValue": "Количество",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "Decimal",
+          "constraints": {
+            "$constraint": "decimal",
+            "precision": 18,
+            "scale": 3,
+            "signMode": "Any"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Resource"
+      }
+    ],
+    "mode": 0,
+    "nonnegativeResources": [
+      {
+        "value": "c71bcc84-c431-5031-97aa-af109a6da9fd"
+      }
+    ]
+  }
+}

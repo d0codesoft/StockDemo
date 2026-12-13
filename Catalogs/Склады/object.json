@@ -1,0 +1,56 @@
+{
+  "object": {
+    "$object": "entity",
+    "id": {
+      "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+    },
+    "name": "Склады",
+    "synonym": {
+      "defaultValue": "Склады",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "7e8bf2a0-2947-5802-9ade-072817c5e6e3"
+        },
+        "name": "Код",
+        "synonym": {
+          "defaultValue": "Код",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "252c8ffb-edfb-5b0e-8ff5-156c3034d8ec"
+        },
+        "name": "Наименование",
+        "synonym": {
+          "defaultValue": "Наименование",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      }
+    ],
+    "hierarchical": false,
+    "hierarchyMode": 0,
+    "ownerIds": [],
+    "codeLength": null,
+    "descriptionLength": null
+  }
+}

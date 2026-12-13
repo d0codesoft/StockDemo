@@ -1,0 +1,180 @@
+{
+  "object": {
+    "$object": "document",
+    "id": {
+      "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+    },
+    "name": "Расход",
+    "synonym": {
+      "defaultValue": "Расход",
+      "translations": {}
+    },
+    "fields": [
+      {
+        "id": {
+          "value": "20d306a4-109f-5240-9af9-603a79fa4e9c"
+        },
+        "name": "Номер",
+        "synonym": {
+          "defaultValue": "Номер",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "String",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "20c38900-b4ed-5991-a851-cbe967fe8a07"
+        },
+        "name": "Момент",
+        "synonym": {
+          "defaultValue": "Момент",
+          "translations": {}
+        },
+        "type": {
+          "$type": "primitive",
+          "primitive": "DateTime",
+          "constraints": null
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "ee616670-4c32-5cc3-aa9e-e0a978c4a725"
+        },
+        "name": "Организация",
+        "synonym": {
+          "defaultValue": "Организация",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "f9fac458-d0b1-58de-913a-900a0888aa34"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      },
+      {
+        "id": {
+          "value": "2d3c48ba-4140-52dd-ae49-9216d20e94a2"
+        },
+        "name": "Склад",
+        "synonym": {
+          "defaultValue": "Склад",
+          "translations": {}
+        },
+        "type": {
+          "$type": "reference",
+          "targetId": {
+            "value": "e40bea9f-b690-59c4-9e72-e846086a1562"
+          }
+        },
+        "namedTypeId": null,
+        "required": true,
+        "role": "Attribute"
+      }
+    ],
+    "numbering": 0,
+    "numberLength": null,
+    "postingEnabled": true,
+    "registerIds": [
+      {
+        "value": "6d8b7bbc-9475-5edd-8b37-2bd52aa97b35"
+      }
+    ]
+  },
+  "collections": [
+    {
+      "id": {
+        "value": "32f29d66-9ed2-5689-90c7-014047bbdbb4"
+      },
+      "name": "Товары",
+      "synonym": {
+        "defaultValue": "Товары",
+        "translations": {}
+      },
+      "ownerId": {
+        "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+      },
+      "fields": [
+        {
+          "id": {
+            "value": "811d80a7-3043-5367-af58-b8fc432bb41c"
+          },
+          "name": "Номенклатура",
+          "synonym": {
+            "defaultValue": "Номенклатура",
+            "translations": {}
+          },
+          "type": {
+            "$type": "reference",
+            "targetId": {
+              "value": "346db12c-492c-5e89-b247-feafc027e456"
+            }
+          },
+          "namedTypeId": null,
+          "required": true,
+          "role": "Attribute"
+        },
+        {
+          "id": {
+            "value": "98447595-00c6-5324-84b4-69e3b27acdac"
+          },
+          "name": "Количество",
+          "synonym": {
+            "defaultValue": "Количество",
+            "translations": {}
+          },
+          "type": {
+            "$type": "primitive",
+            "primitive": "Decimal",
+            "constraints": {
+              "$constraint": "decimal",
+              "precision": 18,
+              "scale": 3,
+              "signMode": "Any"
+            }
+          },
+          "namedTypeId": null,
+          "required": true,
+          "role": "Attribute"
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "d4cbbf97-85cb-5ad9-bafa-b8c871db9ab8",
+      "ownerId": {
+        "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+      },
+      "kind": 0,
+      "sourcePath": "Documents/Расход/ObjectModule.bsl",
+      "lineCount": 17,
+      "procedureCount": 1,
+      "functionCount": 0
+    }
+  ],
+  "assets": [
+    {
+      "id": "3d19ba62-3f22-578f-836a-939b9d0d2f09",
+      "ownerId": {
+        "value": "67fb185b-d3f5-53bc-8045-de90c2ed6e3a"
+      },
+      "kind": 2,
+      "relativePath": "Documents/Расход/ObjectModule.bsl",
+      "contentHash": null
+    }
+  ]
+}

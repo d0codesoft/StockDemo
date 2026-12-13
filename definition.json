@@ -1,0 +1,26 @@
+{
+  "name": "СкладскойУчет",
+  "version": "1.0.0",
+  "objects": [],
+  "namedTypes": [],
+  "collections": [],
+  "modules": [],
+  "forms": [],
+  "assets": [],
+  "relations": [],
+  "unsupportedObjects": [],
+  "diagnostics": [],
+  "source": {
+    "sourceSystem": "SCODEVIA",
+    "sourcePath": "",
+    "sourceVersion": null
+  },
+  "header": {
+    "name": "СкладскойУчет",
+    "version": "1.0.0",
+    "configurationId": {
+      "value": "ecb6a97a-586e-5b47-9a60-a3b7c3c9287c"
+    },
+    "compatibilityMode": "DontUse"
+  }
+}

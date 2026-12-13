@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "definition": "definition.json",
+  "security": "security.json",
+  "parts": [
+    "Catalogs/Организации/object.json",
+    "Catalogs/Склады/object.json",
+    "Catalogs/ЕдиницыИзмерения/object.json",
+    "Catalogs/Номенклатура/object.json",
+    "Registers/ОстаткиТоваров/object.json",
+    "Registers/КонтрольныеОстатки/object.json",
+    "Documents/ВводОстатков/object.json",
+    "Documents/Приход/object.json",
+    "Documents/Расход/object.json"
+  ]
+}
